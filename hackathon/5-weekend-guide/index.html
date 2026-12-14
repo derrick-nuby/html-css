@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- The browser tab title. Change the words, keep the tags. -->
+  <title>Two Days in the Highlands</title>
+
+  <!-- CSS WAY 1 of 3 — EXTERNAL. The whole file index.css is linked here. -->
+  <link rel="stylesheet" href="index.css">
+
+  <!-- CSS WAY 2 of 3 — INTERNAL. These rules only work on this one page. -->
+  <style>
+    .page-note {
+      border: 2px dashed #0D9488;
+      padding: 12px;
+      margin-bottom: 24px;
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- ============================================================
+       TODO 1 — SEMANTIC STRUCTURE  (Day 1)
+         Right now everything below sits loose in the body.
+         Wrap it properly:
+         
+           <header>   the title, the tagline and the <nav> menu
+           <main>     the three sections
+           <footer>   the closing text at the bottom
+         
+         The page already works without this. It will work better with it.
+       ============================================================ -->
+
+  <!-- ============================================================
+       TODO 2 — NAVIGATION MENU  (Day 1)
+         Inside <header>, add a menu that jumps down the page:
+         
+           <nav>
+             <a href="#about">Before You Go</a>
+             <a href="#activities">Three Places to See</a>
+             <a href="#schedule">Your Two-Day Plan</a>
+           </nav>
+         
+         Each href="#name" must match an id="name" further down.
+         Spelling and capital letters must match exactly.
+       ============================================================ -->
+
+  <h1>Two Days in the Highlands</h1>
+
+  <!-- CSS WAY 3 of 3 — INLINE. Written straight onto one element. -->
+  <p style="color: #115E59; font-weight: bold;">Everything worth seeing in one weekend.</p>
+
+  <p class="page-note">
+    This page uses only the HTML and CSS your group already know. Every new idea
+    is marked as a TODO. Delete each TODO comment once you have done it.
+  </p>
+
+  <!-- ============================================================
+       TODO 3 — HERO IMAGE  (Day 1)
+         Put a picture under the heading. The file is already in images/.
+         
+           <img src="images/hero-a.png" alt="Mountains and a lake under a clear sky" width="640">
+         
+         src  = where the file is, starting from this HTML file.
+         alt  = words that describe the picture for someone who cannot see it.
+         Look in images/ for the other option.
+       ============================================================ -->
+
+  <!-- ============================================================
+       TODO 4 — SECTION 1 — BEFORE YOU GO
+         Wrap the next heading and paragraph in:
+         
+           <section id="about" class="content-section">  ...  </section>
+         
+         The id is what the menu link points at.
+         The class is what your CSS will style.
+       ============================================================ -->
+
+  <h2>Before You Go</h2>
+
+  <p>You do not need a week to enjoy the Highlands. This guide gives you two full days, three places worth your time, and what things cost.</p>
+
+  <h3>What to bring</h3>
+
+  <ul>
+    <li>Shoes you can walk in</li>
+    <li>A rain jacket, even in summer</li>
+    <li>Water and something to eat</li>
+    <li>A little cash for the market</li>
+  </ul>
+
+  <!-- ============================================================
+       TODO 5 — SECTION 2 — THREE PLACES TO SEE   (and your cards)
+         Wrap this part in <section id="activities" class="content-section">.
+         
+         Then turn the three headings below into cards. Each card looks like this:
+         
+           <div class="activity-card">
+             <img src="images/FILENAME.png" alt="DESCRIBE IT" width="200">
+             <h3>Card title</h3>
+             <p>One or two sentences.</p>
+           </div>
+         
+         Pictures waiting for you in images/ :
+                    images/card-nature-a.png   (or the -b option)   for “The Falls”
+           images/card-market-a.png   (or the -b option)   for “The Market”
+           images/card-view-a.png   (or the -b option)   for “The Viewpoint”
+         
+         In Day 2 you will put all three cards inside one
+         <div class="card-container"> so they sit side by side.
+       ============================================================ -->
+
+  <h2>Three Places to See</h2>
+
+  <h3>The Falls</h3>
+  <p>A short walk to the loudest waterfall in the valley.</p>
+
+  <h3>The Market</h3>
+  <p>Saturday stalls with food, crafts and music.</p>
+
+  <h3>The Viewpoint</h3>
+  <p>Thirty minutes uphill for the best view there is.</p>
+
+  <h3>Day one, in order</h3>
+
+  <ol>
+    <li>Arrive and leave your bags</li>
+    <li>Walk to the Falls before lunch</li>
+    <li>Eat at the market</li>
+    <li>Watch the sunset from the viewpoint</li>
+  </ol>
+
+  <!-- ============================================================
+       TODO 6 — SECTION 3 — YOUR TWO-DAY PLAN
+         Wrap this part in <section id="schedule" class="content-section">.
+         
+         Give this one an id rule of its own in index.css, because there is
+         only one of it on the page.
+       ============================================================ -->
+
+  <h2>Your Two-Day Plan</h2>
+
+  <table>
+    <caption>What it costs</caption>
+    <thead>
+      <tr>
+        <th>Place</th>
+        <th>Time needed</th>
+        <th>Cost</th>
+        <th>Best time</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>The Falls</td>
+        <td>2 hours</td>
+        <td>Free</td>
+        <td>Morning</td>
+      </tr>
+      <tr>
+        <td>The Market</td>
+        <td>1 hour</td>
+        <td>Bring cash</td>
+        <td>Saturday</td>
+      </tr>
+      <tr>
+        <td>The Viewpoint</td>
+        <td>90 minutes</td>
+        <td>Free</td>
+        <td>Sunset</td>
+      </tr>
+      <tr>
+        <td>Bus around town</td>
+        <td>All day</td>
+        <td>2.00</td>
+        <td>Any time</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <!-- ============================================================
+       TODO 7 — A FORM  (Day 2)
+         Add a form here: Ask for a name, an email and a short message.
+         
+           <form action="#" method="get">
+             <label for="visitor-name">Name</label>
+             <input id="visitor-name" name="visitor-name" type="text" required>
+         
+             <label for="visitor-email">Email</label>
+             <input id="visitor-email" name="visitor-email" type="email" required>
+         
+             <button type="submit">Send</button>
+           </form>
+         
+         Every for="..." must match the id="..." of its input.
+         This form does NOT send a message anywhere. It cannot. Say so on the page.
+       ============================================================ -->
+
+  <h2>Send us your tips</h2>
+
+  <p>Nothing here yet. See TODO 7.</p>
+
+  <p>
+    <a href="https://en.wikipedia.org/wiki/Guide_book">What a travel guide book is (Wikipedia)</a>
+  </p>
+
+  <!-- ============================================================
+       TODO 8 — FOOTER  (Day 1)
+         Move the closing line below into a <footer> element.
+         A footer is a good place for credits and contact details.
+       ============================================================ -->
+
+  <p>Made by ____________ . Pictures included with this starter kit.</p>
+
+</body>
+</html>

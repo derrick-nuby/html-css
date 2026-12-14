@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- The browser tab title. Change the words, keep the tags. -->
+  <title>Our Project</title>
+
+  <!-- CSS WAY 1 of 3 — EXTERNAL. The whole file index.css is linked here. -->
+  <link rel="stylesheet" href="index.css">
+
+  <!-- CSS WAY 2 of 3 — INTERNAL. These rules only work on this one page. -->
+  <style>
+    .page-note {
+      border: 2px dashed #0F766E;
+      padding: 12px;
+      margin-bottom: 24px;
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- ============================================================
+       TODO 1 — SEMANTIC STRUCTURE  (Day 1)
+         Right now everything below sits loose in the body.
+         Wrap it properly:
+         
+           <header>   the title, the tagline and the <nav> menu
+           <main>     the three sections
+           <footer>   the closing text at the bottom
+         
+         The page already works without this. It will work better with it.
+       ============================================================ -->
+
+  <!-- ============================================================
+       TODO 2 — NAVIGATION MENU  (Day 1)
+         Inside <header>, add a menu that jumps down the page:
+         
+           <nav>
+             <a href="#about">About</a>
+             <a href="#activities">What We Offer</a>
+             <a href="#schedule">Timetable</a>
+           </nav>
+         
+         Each href="#name" must match an id="name" further down.
+         Spelling and capital letters must match exactly.
+       ============================================================ -->
+
+  <h1>Our Project</h1>
+
+  <!-- CSS WAY 3 of 3 — INLINE. Written straight onto one element. -->
+  <p style="color: #115E59; font-weight: bold;">Replace this line with your own one-sentence description.</p>
+
+  <p class="page-note">
+    This page uses only the HTML and CSS you already know. Every new idea
+    is marked as a TODO. Delete each TODO comment once you have done it.
+  </p>
+
+  <!-- ============================================================
+       TODO 3 — HERO IMAGE  (Day 1)
+         Put a picture under the heading. The file is already in images/.
+         
+           <img src="images/hero-build.png" alt="Describe your hero picture here" width="640">
+         
+         src  = where the file is, starting from this HTML file.
+         alt  = words that describe the picture for someone who cannot see it.
+         Look in images/ for the other option.
+       ============================================================ -->
+
+  <!-- ============================================================
+       TODO 4 — SECTION 1 — ABOUT
+         Wrap the next heading and paragraph in:
+         
+           <section id="about" class="content-section">  ...  </section>
+         
+         The id is what the menu link points at.
+         The class is what your CSS will style.
+       ============================================================ -->
+
+  <h2>About</h2>
+
+  <p>This is your starting page. Everything on it is HTML you already know. Change the words, then add the new things from the checklist below.</p>
+
+  <h3>Three things people should know</h3>
+
+  <ul>
+    <li>Change this line</li>
+    <li>Change this line too</li>
+    <li>And this one</li>
+  </ul>
+
+  <!-- ============================================================
+       TODO 5 — SECTION 2 — WHAT WE OFFER   (and your cards)
+         Wrap this part in <section id="activities" class="content-section">.
+         
+         Then turn the three headings below into cards. Each card looks like this:
+         
+           <div class="activity-card">
+             <img src="images/FILENAME.png" alt="DESCRIBE IT" width="200">
+             <h3>Card title</h3>
+             <p>One or two sentences.</p>
+           </div>
+         
+         Pictures waiting for you in images/ :
+                    images/spot-tech.png   for “First card”
+           images/spot-nature.png   for “Second card”
+           images/spot-travel.png   for “Third card”
+         
+         In Day 2 you will put all three cards inside one
+         <div class="card-container"> so they sit side by side.
+       ============================================================ -->
+
+  <h2>What We Offer</h2>
+
+  <h3>First card</h3>
+  <p>Write one or two sentences here.</p>
+
+  <h3>Second card</h3>
+  <p>Write one or two sentences here.</p>
+
+  <h3>Third card</h3>
+  <p>Write one or two sentences here.</p>
+
+  <h3>How it works, in order</h3>
+
+  <ol>
+    <li>First step</li>
+    <li>Second step</li>
+    <li>Third step</li>
+    <li>Fourth step</li>
+  </ol>
+
+  <!-- ============================================================
+       TODO 6 — SECTION 3 — TIMETABLE
+         Wrap this part in <section id="schedule" class="content-section">.
+         
+         Give this one an id rule of its own in index.css, because there is
+         only one of it on the page.
+       ============================================================ -->
+
+  <h2>Timetable</h2>
+
+  <table>
+    <caption>Our timetable</caption>
+    <thead>
+      <tr>
+        <th>Day</th>
+        <th>What happens</th>
+        <th>Time</th>
+        <th>Where</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>Monday</td>
+        <td>Change me</td>
+        <td>15:00</td>
+        <td>Change me</td>
+      </tr>
+      <tr>
+        <td>Wednesday</td>
+        <td>Change me</td>
+        <td>16:00</td>
+        <td>Change me</td>
+      </tr>
+      <tr>
+        <td>Friday</td>
+        <td>Change me</td>
+        <td>14:30</td>
+        <td>Change me</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <!-- ============================================================
+       TODO 7 — A FORM  (Day 2)
+         Add a form here: Ask people for the details you actually need.
+         
+           <form action="#" method="get">
+             <label for="visitor-name">Name</label>
+             <input id="visitor-name" name="visitor-name" type="text" required>
+         
+             <label for="visitor-email">Email</label>
+             <input id="visitor-email" name="visitor-email" type="email" required>
+         
+             <button type="submit">Send</button>
+           </form>
+         
+         Every for="..." must match the id="..." of its input.
+         This form does NOT send a message anywhere. It cannot. Say so on the page.
+       ============================================================ -->
+
+  <h2>Get in touch</h2>
+
+  <p>Nothing here yet. See TODO 7.</p>
+
+  <p>
+    <a href="https://developer.mozilla.org/en-US/docs/Web/HTML/Element">HTML elements reference (MDN)</a>
+  </p>
+
+  <!-- ============================================================
+       TODO 8 — FOOTER  (Day 1)
+         Move the closing line below into a <footer> element.
+         A footer is a good place for credits and contact details.
+       ============================================================ -->
+
+  <p>Made by ____________ . Pictures included with this starter kit.</p>
+
+</body>
+</html>

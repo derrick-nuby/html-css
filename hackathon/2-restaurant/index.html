@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- The browser tab title. Change the words, keep the tags. -->
+  <title>The Olive Table</title>
+
+  <!-- CSS WAY 1 of 3 — EXTERNAL. The whole file index.css is linked here. -->
+  <link rel="stylesheet" href="index.css">
+
+  <!-- CSS WAY 2 of 3 — INTERNAL. These rules only work on this one page. -->
+  <style>
+    .page-note {
+      border: 2px dashed #C2410C;
+      padding: 12px;
+      margin-bottom: 24px;
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- ============================================================
+       TODO 1 — SEMANTIC STRUCTURE  (Day 1)
+         Right now everything below sits loose in the body.
+         Wrap it properly:
+         
+           <header>   the title, the tagline and the <nav> menu
+           <main>     the three sections
+           <footer>   the closing text at the bottom
+         
+         The page already works without this. It will work better with it.
+       ============================================================ -->
+
+  <!-- ============================================================
+       TODO 2 — NAVIGATION MENU  (Day 1)
+         Inside <header>, add a menu that jumps down the page:
+         
+           <nav>
+             <a href="#about">About Us</a>
+             <a href="#activities">Our Menu</a>
+             <a href="#schedule">Opening Hours</a>
+           </nav>
+         
+         Each href="#name" must match an id="name" further down.
+         Spelling and capital letters must match exactly.
+       ============================================================ -->
+
+  <h1>The Olive Table</h1>
+
+  <!-- CSS WAY 3 of 3 — INLINE. Written straight onto one element. -->
+  <p style="color: #9A3412; font-weight: bold;">Fresh food, cooked slowly, served warm.</p>
+
+  <p class="page-note">
+    This page uses only the HTML and CSS your group already know. Every new idea
+    is marked as a TODO. Delete each TODO comment once you have done it.
+  </p>
+
+  <!-- ============================================================
+       TODO 3 — HERO IMAGE  (Day 1)
+         Put a picture under the heading. The file is already in images/.
+         
+           <img src="images/hero-a.png" alt="A restaurant front with a striped awning" width="640">
+         
+         src  = where the file is, starting from this HTML file.
+         alt  = words that describe the picture for someone who cannot see it.
+         Look in images/ for the other option.
+       ============================================================ -->
+
+  <!-- ============================================================
+       TODO 4 — SECTION 1 — ABOUT US
+         Wrap the next heading and paragraph in:
+         
+           <section id="about" class="content-section">  ...  </section>
+         
+         The id is what the menu link points at.
+         The class is what your CSS will style.
+       ============================================================ -->
+
+  <h2>About Us</h2>
+
+  <p>We are a small family kitchen on the corner of Market Street. Everything on our menu is cooked the same morning you eat it.</p>
+
+  <h3>What makes us different</h3>
+
+  <ul>
+    <li>We cook everything on the day</li>
+    <li>We buy from the market next door</li>
+    <li>We write a new menu each week</li>
+    <li>Children eat for half price</li>
+  </ul>
+
+  <!-- ============================================================
+       TODO 5 — SECTION 2 — OUR MENU   (and your cards)
+         Wrap this part in <section id="activities" class="content-section">.
+         
+         Then turn the three headings below into cards. Each card looks like this:
+         
+           <div class="activity-card">
+             <img src="images/FILENAME.png" alt="DESCRIBE IT" width="200">
+             <h3>Card title</h3>
+             <p>One or two sentences.</p>
+           </div>
+         
+         Pictures waiting for you in images/ :
+                    images/card-starter-a.png   (or the -b option)   for “Starters”
+           images/card-main-a.png   (or the -b option)   for “Main Dishes”
+           images/card-dessert-a.png   (or the -b option)   for “Desserts”
+         
+         In Day 2 you will put all three cards inside one
+         <div class="card-container"> so they sit side by side.
+       ============================================================ -->
+
+  <h2>Our Menu</h2>
+
+  <h3>Starters</h3>
+  <p>Warm soups and small plates to share.</p>
+
+  <h3>Main Dishes</h3>
+  <p>Slow-cooked plates with seasonal vegetables.</p>
+
+  <h3>Desserts</h3>
+  <p>Cakes and cold sweets made in our kitchen.</p>
+
+  <h3>How to book a table</h3>
+
+  <ol>
+    <li>Choose a day and a time</li>
+    <li>Fill in the form below</li>
+    <li>We reply the same evening</li>
+    <li>Arrive five minutes early</li>
+  </ol>
+
+  <!-- ============================================================
+       TODO 6 — SECTION 3 — OPENING HOURS
+         Wrap this part in <section id="schedule" class="content-section">.
+         
+         Give this one an id rule of its own in index.css, because there is
+         only one of it on the page.
+       ============================================================ -->
+
+  <h2>Opening Hours</h2>
+
+  <table>
+    <caption>Menu prices</caption>
+    <thead>
+      <tr>
+        <th>Dish</th>
+        <th>Small</th>
+        <th>Large</th>
+        <th>Vegetarian</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>Tomato soup</td>
+        <td>3.00</td>
+        <td>5.00</td>
+        <td>Yes</td>
+      </tr>
+      <tr>
+        <td>Grilled chicken</td>
+        <td>6.50</td>
+        <td>9.00</td>
+        <td>No</td>
+      </tr>
+      <tr>
+        <td>Garden salad</td>
+        <td>4.00</td>
+        <td>6.00</td>
+        <td>Yes</td>
+      </tr>
+      <tr>
+        <td>Chocolate cake</td>
+        <td>3.50</td>
+        <td>5.50</td>
+        <td>Yes</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <!-- ============================================================
+       TODO 7 — A FORM  (Day 2)
+         Add a form here: Ask for a name, a date and the number of people.
+         
+           <form action="#" method="get">
+             <label for="visitor-name">Name</label>
+             <input id="visitor-name" name="visitor-name" type="text" required>
+         
+             <label for="visitor-email">Email</label>
+             <input id="visitor-email" name="visitor-email" type="email" required>
+         
+             <button type="submit">Send</button>
+           </form>
+         
+         Every for="..." must match the id="..." of its input.
+         This form does NOT send a message anywhere. It cannot. Say so on the page.
+       ============================================================ -->
+
+  <h2>Book a table</h2>
+
+  <p>Nothing here yet. See TODO 7.</p>
+
+  <p>
+    <a href="https://en.wikipedia.org/wiki/Brigade_de_cuisine">How a restaurant kitchen is organised (Wikipedia)</a>
+  </p>
+
+  <!-- ============================================================
+       TODO 8 — FOOTER  (Day 1)
+         Move the closing line below into a <footer> element.
+         A footer is a good place for credits and contact details.
+       ============================================================ -->
+
+  <p>Made by ____________ . Pictures included with this starter kit.</p>
+
+</body>
+</html>

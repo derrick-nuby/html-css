@@ -1,0 +1,286 @@
+/* =========================================================
+   Green Streets — index.css
+   ---------------------------------------------------------
+   Everything ACTIVE in this file is CSS your group already know:
+   colour, fonts, borders, margin and padding.
+
+   Everything NEW is written as a TODO with the braces empty,
+   so nothing happens until you fill it in.
+
+   Remember: a class selector starts with a dot   .like-this
+             an id selector starts with a hash    #like-this
+   ========================================================= */
+
+
+/* ---------- the whole page ---------- */
+
+body {
+  background-color: #F8FDF9;
+  color: #052E16;
+  font-family: Verdana, Geneva, sans-serif;
+  font-size: 16px;
+  line-height: 1.6;
+  margin: 0;
+  padding: 28px;
+}
+
+
+/* ---------- headings and text ---------- */
+
+h1 {
+  color: #14532D;
+  font-size: 36px;
+  letter-spacing: -0.5px;
+  margin-top: 0;
+  margin-bottom: 6px;
+}
+
+h2 {
+  color: #15803D;
+  font-size: 26px;
+  border-bottom: 3px solid #15803D;
+  padding-bottom: 6px;
+  margin-top: 40px;
+}
+
+h3 {
+  color: #052E16;
+  font-size: 20px;
+  margin-bottom: 4px;
+}
+
+p {
+  margin-top: 0;
+  margin-bottom: 16px;
+}
+
+a {
+  color: #14532D;
+  text-decoration: underline;
+}
+
+strong {
+  color: #14532D;
+}
+
+
+/* ---------- lists ---------- */
+
+ul,
+ol {
+  background-color: #ECFDF5;
+  border-left: 5px solid #15803D;
+  padding: 14px 14px 14px 36px;
+  margin-bottom: 20px;
+}
+
+li {
+  margin-bottom: 6px;
+}
+
+
+/* ---------- table ---------- */
+
+table {
+  border-collapse: collapse;
+  margin-bottom: 20px;
+}
+
+caption {
+  text-align: left;
+  font-weight: bold;
+  padding-bottom: 8px;
+}
+
+th,
+td {
+  border: 1px solid #052E16;
+  padding: 9px 15px;
+  text-align: left;
+}
+
+th {
+  background-color: #15803D;
+  color: #ffffff;
+}
+
+td {
+  background-color: #ffffff;
+}
+
+
+/* ---------- pictures ----------
+   A small bit of breathing room. The rule that makes pictures
+   fit a phone is TODO 7, further down. */
+
+img {
+  display: block;
+  margin-bottom: 18px;
+  border-radius: 10px;
+}
+
+
+/* =========================================================
+   TODO 1 — REUSABLE SECTION CLASS            (Day 1)
+
+   Use it on all three sections:
+       <section id="about" class="content-section">
+
+   Try: background-color, border, border-radius, padding,
+        margin-bottom. Change ONE value and watch all three
+        sections change together.
+   ========================================================= */
+
+.content-section {
+
+}
+
+
+/* =========================================================
+   TODO 2 — THE ID RULE                        (Day 1)
+
+   Only one element on the page has id="schedule",
+   so this rule styles exactly one thing.
+   Try: border-left: 6px solid #0EA5E9;
+   ========================================================= */
+
+#schedule {
+
+}
+
+
+/* =========================================================
+   TODO 3 — THE CARD CLASS                     (Day 1)
+
+   Use it on every card:  <div class="activity-card">
+   Try: border, padding, margin-bottom, background-color.
+   ========================================================= */
+
+.activity-card {
+
+}
+
+
+/* =========================================================
+   TODO 4 — CARDS SIDE BY SIDE                 (Day 2)
+
+   Put your cards inside <div class="card-container">
+   then make THIS rule a flex container.
+
+       display: flex;
+       gap: 20px;
+       flex-wrap: wrap;
+
+   The flex rule goes on the CONTAINER, never on the card.
+   ========================================================= */
+
+.card-container {
+
+}
+
+
+/* =========================================================
+   TODO 5 — LET THE CARDS STRETCH AND SHRINK   (Day 2)
+
+   Add to .activity-card above, or write it here:
+       flex: 1 1 220px;
+   ========================================================= */
+
+
+/* =========================================================
+   TODO 6 — THE MENU BAR                       (Day 2)
+
+   Use it on your <nav class="site-nav">.
+       display: flex;
+       gap: 16px;
+       flex-wrap: wrap;
+       align-items: center;
+   ========================================================= */
+
+.site-nav {
+
+}
+
+
+/* =========================================================
+   TODO 7 — PICTURES THAT FIT                  (Day 2)
+
+   There is already a small img rule higher up in this file.
+   Add two more lines to it, or write them here, to stop a wide
+   picture pushing the page sideways on a phone:
+
+       max-width: 100%;
+       height: auto;
+   ========================================================= */
+
+img {
+
+}
+
+
+/* =========================================================
+   TODO 8 — THE FORM                           (Day 2)
+
+   Make labels sit on their own line, give inputs some
+   padding and a border, and make the button look clickable.
+   ========================================================= */
+
+label {
+
+}
+
+input,
+textarea {
+
+}
+
+button {
+
+}
+
+
+/* =========================================================
+   TODO 9 — HOVER AND KEYBOARD FOCUS           (Day 2)
+
+   hover  = for people using a mouse.
+   focus-visible = for people pressing the Tab key.
+   You need BOTH.
+   ========================================================= */
+
+a:hover,
+button:hover {
+
+}
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+textarea:focus-visible {
+
+}
+
+
+/* =========================================================
+   TODO 10 — SMALL SCREENS                     (Day 2)
+
+   Media queries go at the BOTTOM of the file so they win.
+   Inside the braces, change the layout for narrow screens:
+
+       .card-container { flex-direction: column; }
+       .site-nav       { flex-direction: column; }
+
+   THEN CHECK FOR SIDEWAYS SCROLLING.
+
+   A table will not shrink on its own. It is the usual reason a
+   page slides sideways on a phone. Make it smaller in here too:
+
+       th, td { padding: 6px 8px; font-size: 14px; }
+       body   { padding: 14px; }
+
+   Test it by making the browser window very narrow.
+   Ask yourself: which element is wider than the screen?
+   ========================================================= */
+
+@media (max-width: 600px) {
+
+}

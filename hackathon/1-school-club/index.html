@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- The browser tab title. Change the words, keep the tags. -->
+  <title>Eagles Basketball Club</title>
+
+  <!-- CSS WAY 1 of 3 — EXTERNAL. The whole file index.css is linked here. -->
+  <link rel="stylesheet" href="index.css">
+
+  <!-- CSS WAY 2 of 3 — INTERNAL. These rules only work on this one page. -->
+  <style>
+    .page-note {
+      border: 2px dashed #4F46E5;
+      padding: 12px;
+      margin-bottom: 24px;
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- ============================================================
+       TODO 1 — SEMANTIC STRUCTURE  (Day 1)
+         Right now everything below sits loose in the body.
+         Wrap it properly:
+         
+           <header>   the title, the tagline and the <nav> menu
+           <main>     the three sections
+           <footer>   the closing text at the bottom
+         
+         The page already works without this. It will work better with it.
+       ============================================================ -->
+
+  <!-- ============================================================
+       TODO 2 — NAVIGATION MENU  (Day 1)
+         Inside <header>, add a menu that jumps down the page:
+         
+           <nav>
+             <a href="#about">About the Club</a>
+             <a href="#activities">What We Do</a>
+             <a href="#schedule">Training Times</a>
+           </nav>
+         
+         Each href="#name" must match an id="name" further down.
+         Spelling and capital letters must match exactly.
+       ============================================================ -->
+
+  <h1>Eagles Basketball Club</h1>
+
+  <!-- CSS WAY 3 of 3 — INLINE. Written straight onto one element. -->
+  <p style="color: #3730A3; font-weight: bold;">Train hard, play together, have fun.</p>
+
+  <p class="page-note">
+    This page uses only the HTML and CSS your group already know. Every new idea
+    is marked as a TODO. Delete each TODO comment once you have done it.
+  </p>
+
+  <!-- ============================================================
+       TODO 3 — HERO IMAGE  (Day 1)
+         Put a picture under the heading. The file is already in images/.
+         
+           <img src="images/hero-a.png" alt="Club members cheering around a trophy" width="640">
+         
+         src  = where the file is, starting from this HTML file.
+         alt  = words that describe the picture for someone who cannot see it.
+         Look in images/ for the other option.
+       ============================================================ -->
+
+  <!-- ============================================================
+       TODO 4 — SECTION 1 — ABOUT THE CLUB
+         Wrap the next heading and paragraph in:
+         
+           <section id="about" class="content-section">  ...  </section>
+         
+         The id is what the menu link points at.
+         The class is what your CSS will style.
+       ============================================================ -->
+
+  <h2>About the Club</h2>
+
+  <p>The Eagles meet three times a week. You do not need any experience to start. Bring trainers, bring water, and bring a good attitude.</p>
+
+  <h3>Why join the Eagles</h3>
+
+  <ul>
+    <li>Get fitter without noticing</li>
+    <li>Make friends across year groups</li>
+    <li>Learn to win and lose well</li>
+    <li>Represent your school</li>
+  </ul>
+
+  <!-- ============================================================
+       TODO 5 — SECTION 2 — WHAT WE DO   (and your cards)
+         Wrap this part in <section id="activities" class="content-section">.
+         
+         Then turn the three headings below into cards. Each card looks like this:
+         
+           <div class="activity-card">
+             <img src="images/FILENAME.png" alt="DESCRIBE IT" width="200">
+             <h3>Card title</h3>
+             <p>One or two sentences.</p>
+           </div>
+         
+         Pictures waiting for you in images/ :
+                    images/card-training-a.png   (or the -b option)   for “Training”
+           images/card-games-a.png   (or the -b option)   for “Matches”
+           images/card-social-a.png   (or the -b option)   for “Club Life”
+         
+         In Day 2 you will put all three cards inside one
+         <div class="card-container"> so they sit side by side.
+       ============================================================ -->
+
+  <h2>What We Do</h2>
+
+  <h3>Training</h3>
+  <p>Skills, drills and fitness with our coaches.</p>
+
+  <h3>Matches</h3>
+  <p>Friendly games against other schools each term.</p>
+
+  <h3>Club Life</h3>
+  <p>Team socials, trips and end-of-year awards.</p>
+
+  <h3>Your first week, step by step</h3>
+
+  <ol>
+    <li>Come to a Monday session</li>
+    <li>Borrow a bib from the coach</li>
+    <li>Join a small-sided game</li>
+    <li>Tell us if you want to stay</li>
+  </ol>
+
+  <!-- ============================================================
+       TODO 6 — SECTION 3 — TRAINING TIMES
+         Wrap this part in <section id="schedule" class="content-section">.
+         
+         Give this one an id rule of its own in index.css, because there is
+         only one of it on the page.
+       ============================================================ -->
+
+  <h2>Training Times</h2>
+
+  <table>
+    <caption>Training times</caption>
+    <thead>
+      <tr>
+        <th>Day</th>
+        <th>Group</th>
+        <th>Time</th>
+        <th>Place</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>Monday</td>
+        <td>Beginners</td>
+        <td>15:30</td>
+        <td>Main Hall</td>
+      </tr>
+      <tr>
+        <td>Wednesday</td>
+        <td>All players</td>
+        <td>16:00</td>
+        <td>Outdoor Court</td>
+      </tr>
+      <tr>
+        <td>Friday</td>
+        <td>Match squad</td>
+        <td>15:30</td>
+        <td>Main Hall</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <!-- ============================================================
+       TODO 7 — A FORM  (Day 2)
+         Add a form here: Tell us your name and which group suits you.
+         
+           <form action="#" method="get">
+             <label for="visitor-name">Name</label>
+             <input id="visitor-name" name="visitor-name" type="text" required>
+         
+             <label for="visitor-email">Email</label>
+             <input id="visitor-email" name="visitor-email" type="email" required>
+         
+             <button type="submit">Send</button>
+           </form>
+         
+         Every for="..." must match the id="..." of its input.
+         This form does NOT send a message anywhere. It cannot. Say so on the page.
+       ============================================================ -->
+
+  <h2>Register your interest</h2>
+
+  <p>Nothing here yet. See TODO 7.</p>
+
+  <p>
+    <a href="https://en.wikipedia.org/wiki/Rules_of_basketball">Basketball rules on Wikipedia</a>
+  </p>
+
+  <!-- ============================================================
+       TODO 8 — FOOTER  (Day 1)
+         Move the closing line below into a <footer> element.
+         A footer is a good place for credits and contact details.
+       ============================================================ -->
+
+  <p>Made by ____________ . Pictures included with this starter kit.</p>
+
+</body>
+</html>
